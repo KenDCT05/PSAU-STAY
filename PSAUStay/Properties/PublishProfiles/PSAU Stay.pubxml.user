@@ -1,0 +1,298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit http://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>\\172.16.0.7\psauStay</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="About.aspx">
+      <publishTime>02/11/2026 15:27:30</publishTime>
+    </File>
+    <File Include="AccessDenied.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Account/AccessLevel.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Account/ChangePassword.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Account/GenerateAdmin.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Account/Login.aspx">
+      <publishTime>02/11/2026 16:30:36</publishTime>
+    </File>
+    <File Include="Account/Logout.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Account/ManageUsers.aspx">
+      <publishTime>02/04/2026 15:42:18</publishTime>
+    </File>
+    <File Include="Account/Registration.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Account/ResetPassword.aspx">
+      <publishTime>01/27/2026 16:12:00</publishTime>
+    </File>
+    <File Include="Account/Web.config">
+      <publishTime>02/11/2026 16:42:05</publishTime>
+    </File>
+    <File Include="Admin/ActiveGuest.aspx">
+      <publishTime>02/10/2026 10:26:23</publishTime>
+    </File>
+    <File Include="Admin/AddRoom.aspx">
+      <publishTime>02/04/2026 16:59:20</publishTime>
+    </File>
+    <File Include="Admin/AvailableRooms.aspx">
+      <publishTime>02/10/2026 08:52:13</publishTime>
+    </File>
+    <File Include="Admin/Checkout.aspx">
+      <publishTime>02/10/2026 10:48:38</publishTime>
+    </File>
+    <File Include="Admin/ConfirmGuestDetails.aspx">
+      <publishTime>02/04/2026 14:29:40</publishTime>
+    </File>
+    <File Include="Admin/Dashboard.aspx">
+      <publishTime>02/10/2026 11:00:05</publishTime>
+    </File>
+    <File Include="Admin/EditRoom.aspx">
+      <publishTime>02/03/2026 08:06:20</publishTime>
+    </File>
+    <File Include="Admin/GuestDetails.aspx">
+      <publishTime>02/05/2026 15:30:29</publishTime>
+    </File>
+    <File Include="Admin/GuestList.aspx">
+      <publishTime>02/05/2026 15:27:50</publishTime>
+    </File>
+    <File Include="Admin/Maintenance.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Admin/ManageRooms.aspx">
+      <publishTime>02/03/2026 10:51:28</publishTime>
+    </File>
+    <File Include="Admin/ManageUsers.aspx">
+      <publishTime>02/04/2026 15:42:19</publishTime>
+    </File>
+    <File Include="Admin/NotifyHousekeeping.aspx">
+      <publishTime>02/09/2026 15:59:46</publishTime>
+    </File>
+    <File Include="Admin/Reservations.aspx">
+      <publishTime>02/05/2026 10:55:35</publishTime>
+    </File>
+    <File Include="Admin/RoomList.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Admin/RoomRequest.aspx">
+      <publishTime>02/04/2026 09:37:59</publishTime>
+    </File>
+    <File Include="Admin/RoomStatus.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Admin/RoomUnits.aspx">
+      <publishTime>02/09/2026 14:17:52</publishTime>
+    </File>
+    <File Include="Admin/ViewReservation.aspx">
+      <publishTime>02/05/2026 13:59:30</publishTime>
+    </File>
+    <File Include="Admin/WaitList.aspx">
+      <publishTime>02/10/2026 09:26:25</publishTime>
+    </File>
+    <File Include="AdminControl.master">
+      <publishTime>02/10/2026 08:54:33</publishTime>
+    </File>
+    <File Include="AvailableRooms.aspx">
+      <publishTime>02/10/2026 09:45:10</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Data.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:41</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Office.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:44</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Pdf.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Printing.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.RichEdit.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:48</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Web.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:39</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Data.v17.1.dll">
+      <publishTime>03/04/2025 10:07:41</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Office.v17.1.Core.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Pdf.v17.1.Core.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Printing.v17.1.Core.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/DevExpress.RichEdit.v17.1.Core.dll">
+      <publishTime>03/04/2025 10:07:48</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.ASPxThemes.v17.1.dll">
+      <publishTime>03/04/2025 10:07:40</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.Resources.v17.1.dll">
+      <publishTime>03/04/2025 10:07:46</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.v17.1.dll">
+      <publishTime>03/04/2025 10:07:40</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Data.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:41</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Office.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Pdf.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Printing.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.RichEdit.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:48</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Web.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:40</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Data.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:41</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Office.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Pdf.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Printing.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.RichEdit.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:48</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Web.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:40</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.FriendlyUrls.dll">
+      <publishTime>01/22/2026 15:22:35</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>01/22/2026 15:22:36</publishTime>
+    </File>
+    <File Include="bin/PSAUStay.dll">
+      <publishTime>02/11/2026 16:42:06</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Data.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:41</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Office.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Pdf.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Printing.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:45</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.RichEdit.v17.1.Core.resources.dll">
+      <publishTime>03/04/2025 10:07:48</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Web.v17.1.resources.dll">
+      <publishTime>03/04/2025 10:07:40</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.Formatting.dll">
+      <publishTime>01/22/2026 15:22:35</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.dll">
+      <publishTime>01/22/2026 15:22:36</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.WebHost.dll">
+      <publishTime>01/22/2026 15:22:35</publishTime>
+    </File>
+    <File Include="Booking.aspx">
+      <publishTime>02/03/2026 08:07:31</publishTime>
+    </File>
+    <File Include="BookingSuccess.aspx">
+      <publishTime>02/10/2026 08:12:03</publishTime>
+    </File>
+    <File Include="ConfirmReservation.aspx">
+      <publishTime>02/05/2026 10:44:41</publishTime>
+    </File>
+    <File Include="Default.aspx">
+      <publishTime>02/11/2026 14:20:11</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="HouseKeeper/HouseKeeperControl.master">
+      <publishTime>02/09/2026 08:47:13</publishTime>
+    </File>
+    <File Include="HouseKeeper/HouseKeeperDashboard.aspx">
+      <publishTime>02/09/2026 15:36:16</publishTime>
+    </File>
+    <File Include="Images/Background01.jpg">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Images/hostel.jpg">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Images/hostelbackground.jpg">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Images/igps-09762.jpg">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Images/psau-logo.png">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="OnlineBooking.aspx">
+      <publishTime>02/10/2026 08:01:39</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="RoomDetails.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Rooms.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Site.Master">
+      <publishTime>02/11/2026 14:13:37</publishTime>
+    </File>
+    <File Include="Site.Mobile.Master">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="UploadPayment.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Uploads/Jun.png">
+      <publishTime>02/11/2026 15:19:52</publishTime>
+    </File>
+    <File Include="Uploads/Paul.jpg">
+      <publishTime>02/11/2026 15:19:51</publishTime>
+    </File>
+    <File Include="ViewSwitcher.ascx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>02/11/2026 16:42:06</publishTime>
+    </File>
+    <File Include="WebForm1.aspx">
+      <publishTime>01/22/2026 15:22:33</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
